@@ -46,20 +46,30 @@ const LayoutExample = () => {
                 />
 
                 {/* CONTENT */}
-                <View style={[styles.content, { margin: isSmallDevice ? 15 : 25 }]}>
+                <View style={[styles.content, { margin: isSmallDevice ? 15 : 25 ,flexShrink:1}]}>
                     <Text style={[styles.title, { fontSize: isSmallDevice ? 20 : 35 }]}>Product Title</Text>
-                    <View style={{ flexDirection: 'row', flexWrap: 'wrap', justifyContent:'space-between' }}>
-                        <View style={{backgroundColor:'red'}}>
+                    <View style={{ flexDirection: 'row', justifyContent:'space-between' }}>
+                        <View style={{flexShrink:1 ,backgroundColor:'red'}}>
 
 
-                            <Text style={[styles.description, {flexShrink:1 ,fontSize: isSmallDevice ? 12 : 25 }]}>
+                            <Text style={[styles.description, {fontSize: isSmallDevice ? 12 : 25 }]}>
                                 This is a sample product This This is a sample product ThisThis is a sample product ThisThis is a sample product ThisThis is a sample product This
                             </Text>
                             <Text style={[styles.description, { fontSize: isSmallDevice ? 12 : 25 }]}>
-                                This is
+                                This is 
+                                This is 
+                                This is 
+                                This is 
+                                This is 
+                                This is 
+                                This is 
+                                This is 
+                                This is 
+                                This is 
+                                This is 
                             </Text>
                         </View>
-                        <View style={{ height: 50, width: 50, flexDirection:'flex-end',backgroundColor: 'yellow' }} />
+                        <View style={{ height: 50, width: 50,backgroundColor: 'yellow',alignContent:'flex-start' }} />
                     </View>
                 
                     <Text style={styles.price}>$99</Text>

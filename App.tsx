@@ -26,6 +26,12 @@ import ResponsiveExample from './Responsive';
 import { AlignExample } from './AlignEx';
 import PlatformExample from './Platform';
 import LayoutExample from './LayoutEX';
+import WindowDim from './WindowDim';
+import ResponsiveGrid from './ResponsiveGrid';
+import SafeAreaEX from './SafeArea';
+import DarkMode from './DarkMode';
+import Cart from './Cart';
+
 const App = () => {
   return (
     <SafeAreaProvider>
@@ -112,7 +118,12 @@ const App = () => {
 {/* <AlignExample /> */}
 {/* <PlatformExample /> */}
 {/* <ResponsiveExample /> */}
-<LayoutExample />
+{/* <LayoutExample />*/}
+{/* <WindowDim/> */}
+{/* <ResponsiveGrid /> */}
+{/* <SafeAreaEX /> */}
+{/* <DarkMode /> */}
+<Cart />
 
 </SafeAreaView>
 
