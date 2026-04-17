@@ -95,7 +95,6 @@ export default function FlayListRandImg() {
     fetchPhotos(1, true);
   };
  
-  // ... (renderItem remains the same)
  
   return (
     <View

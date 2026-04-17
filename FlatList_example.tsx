@@ -14,7 +14,7 @@ type ItemType = {
 };
 
 export default function FlatListMasterDemo() {
-  // ✅ ALL HOOKS AT TOP (IMPORTANT)
+  //  ALL HOOKS AT TOP (IMPORTANT)
   const flatListRef = useRef<FlatList<ItemType> | null>(null);
 
   const [data, setData] = useState<ItemType[]>(
@@ -29,7 +29,7 @@ export default function FlatListMasterDemo() {
   const [loadingMore, setLoadingMore] = useState(false);
   const [visibleItems, setVisibleItems] = useState<string[]>([]);
 
-  // ✅ STABLE VIEWABILITY HANDLER (NO HOOK ERROR)
+  // STABLE VIEWABILITY HANDLER (NO HOOK ERROR)
   const onViewableItemsChanged = useRef(
     ({ viewableItems }: any) => {
       setVisibleItems(viewableItems.map((v: any) => v.item.id));

@@ -47,7 +47,7 @@ export type UseAppThemeReturn = {
 export const useAppTheme = (): UseAppThemeReturn => {
   const colorScheme = useColorScheme();
  
-  const isDark = colorScheme === "dark";
+  const isDark = colorScheme === "light";
   const theme = isDark ? darkTheme : lightTheme;
  
   return { theme, isDark };

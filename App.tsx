@@ -31,6 +31,14 @@ import ResponsiveGrid from './ResponsiveGrid';
 import SafeAreaEX from './SafeArea';
 import DarkMode from './DarkMode';
 import Cart from './Cart';
+import Parent from './use_imperative/Parent';
+import KeyboardEx from './KeyBoard';
+import KeyboardBasic from './KeyboardBasic';
+import AppStateEx from './AppState';
+import LinkingExamplee from './LinkingEx';
+import LinkingExample from './LinkingPrac/LinkingScreen';
+import PermissionExample from './PermissionEx';
+import PermissionsfolderExample from './Permissions/PermissionExample';
 
 const App = () => {
   return (
@@ -67,39 +75,21 @@ const App = () => {
         </ScrollView> */}
         </View>
 {/* <ScrollViewMasterDemo /> */}
-{/* <FlatListMasterDemo /> */}
+<FlatListMasterDemo />
 {/* <SectionListMasterDemo /> */}
 {/*  <ScrollView style={{padding:20}} >
           <Text>Vertical Scroll </Text>
           <Text>hii</Text>
           <Text>hiii</Text>
-          <Text>hiii</Text>
-          <Text>hiiii</Text>
-          <Text>hiiiii</Text>
-          <Text>hiiiiii</Text>
-          <Text>hii</Text>
-          <Text>hiii</Text>
-          <Text>hiii</Text>
-          <Text>hiiii</Text>
-          <Text>hiiiii</Text>
-          <Text>hiiiiii</Text>
-          <Text>hii</Text>
-          <Text>hiii</Text>
-          <Text>hiii</Text>
-          <Text>hiiii</Text>
-          <Text>hiiiii</Text>
-          <Text>hiiiiii</Text>
-          <Text>hii</Text>
-          <Text>hiii</Text>
-          <Text>hiii</Text>
-          <Text>hiiii</Text>
-        
+          <Text>hiii</Text>  
         </ScrollView> */}
 
 
-  {/*   <Example /> */}
+{/* -----------------------------DIFFERENT PRACTICALS-------------------------- */}
+
+{/*   <Example /> */}
 {/* <FlatListexmp /> */}
-{/* <FlayListRandImg></FlayListRandImg> */}
+{/* <FlayListRandImg /> */}
 {/* <Login /> */}
 {/* <PressableEx />*/}
 {/*  <PressRetentionExample /> */}
@@ -123,7 +113,15 @@ const App = () => {
 {/* <ResponsiveGrid /> */}
 {/* <SafeAreaEX /> */}
 {/* <DarkMode /> */}
-<Cart />
+{/* <Cart /> */}
+{/* <Parent />*/}
+{/* <KeyboardEx /> */}
+{/* <KeyboardBasic />*/}
+{/* <AppStateEx /> */}
+{/* <LinkingExamplee /> */}
+{/* <LinkingExample />*/}
+{/* <PermissionExample /> */}
+{/* <PermissionsfolderExample /> */}
 
 </SafeAreaView>
 
